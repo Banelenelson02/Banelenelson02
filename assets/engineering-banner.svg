@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+<title id="title">Banele Nelson Ntuli | Software and Data Engineering</title>
+<desc id="desc">Animated dark engineering dashboard with flowing data, a terminal and a green network.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f1c"/><stop offset="1" stop-color="#142a35"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#2ea043"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#a2c7cf" stroke-opacity=".08" fill="none"/></pattern>
+</defs>
+<rect x="1" y="1" width="1098" height="298" rx="18" fill="url(#bg)" stroke="#294750"/>
+<rect x="2" y="2" width="1096" height="296" rx="18" fill="url(#grid)"/>
+<path d="M22 2H1078" stroke="url(#edge)" stroke-width="3"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
+ <circle cx="34" cy="31" r="5" fill="#5ee29a"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+ <text x="50" y="36" fill="#75e6aa">SYSTEM ONLINE</text>
+ <text x="1064" y="36" text-anchor="end" fill="#9ab1c4">JOHANNESBURG / ZA</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="42" y="88" font-size="16" letter-spacing="3" fill="#91a8bd">HELLO WORLD, I'M</text>
+ <text x="40" y="140" font-size="48" font-weight="bold" fill="#f4fafc">Banele Nelson Ntuli</text>
+ <text x="43" y="176" font-size="21" fill="#6ee7a0">Software Developer  /  Data Engineering</text>
+ <text x="43" y="204" font-size="15" fill="#a9c4d4">WeThinkCode_ student · Peer Tutor · AI enthusiast</text>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">
+ <rect x="42" y="226" width="545" height="43" rx="7" fill="#07111c" stroke="#26434a"/>
+ <text x="58" y="252" fill="#6ee7a0">$</text><text x="77" y="252" fill="#cde9f4">build --learn --ship --repeat</text>
+ <rect x="352" y="239" width="8" height="16" fill="#6ee7a0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(660,62)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+ <rect x="0" y="0" width="400" height="206" rx="12" fill="#0b1724" stroke="#294750"/>
+ <text x="20" y="28" fill="#a9c4d4" font-size="12" letter-spacing="2">DATA FLOW / LIVE CONCEPT</text>
+ <g fill="none" stroke="#426a78" stroke-width="2"><path d="M75 80H200H325"/><path d="M200 80V147H325"/></g>
+ <g stroke="#67e8a5" stroke-width="1.5" fill="#142b2e">
+  <rect x="28" y="58" width="94" height="44" rx="7"/><rect x="153" y="58" width="94" height="44" rx="7"/><rect x="278" y="58" width="94" height="44" rx="7"/>
+  <rect x="278" y="125" width="94" height="44" rx="7"/>
+ </g>
+ <g fill="#d5f8e5" font-size="12" text-anchor="middle"><text x="75" y="85">INGEST</text><text x="200" y="85">PROCESS</text><text x="325" y="85">STORE</text><text x="325" y="152">ANALYSE</text></g>
+ <circle r="4" fill="#60e6a1"><animateMotion path="M122 80 H153" dur="1.7s" repeatCount="indefinite"/></circle>
+ <circle r="4" fill="#38bdf8"><animateMotion path="M247 80 H278" dur="1.7s" begin=".4s" repeatCount="indefinite"/></circle>
+ <circle r="4" fill="#60e6a1"><animateMotion path="M200 102 V147 H278" dur="2.6s" repeatCount="indefinite"/></circle>
+ <text x="20" y="187" fill="#6ee7a0" font-size="11">●  BUILDING IN PUBLIC</text>
+</g>
+</svg>
